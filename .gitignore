@@ -1,0 +1,18 @@
+
+# Virtual environment
+myenv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Database files (contains user records)
+*.db
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Operating system files
+.DS_Store
+Thumbs.db
